@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- 공부용으로 나눈 버전: 내용(data.js) · 모양(style.css) · 동작(app.js) · 사진(images.js + img 폴더) -->
+<script src="data.js"></script>
+<!-- 링크 미리보기 제목·설명 (위 pageTitle 과 같이 바꿔요) -->
+<title>나의 iPhone 12</title>
+<meta property="og:title" content="나의 iPhone 12">
+<meta property="og:description" content="이 휴대폰, 지금 안전할까요? 스미싱·보이스피싱 체험">
+<meta property="og:type" content="website">
+<meta name="description" content="이 휴대폰, 지금 안전할까요? 스미싱·보이스피싱 체험">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="root">
+<div id="namebox"><div class="nbx"><div class="nbx-ic">📱</div><h2>스미싱·보이스피싱 체험</h2><p>누군가의 휴대폰을 직접 켜고, 문자를 확인해 보세요.<br>이 폰의 주인 이름을 입력해 주세요.</p><input id="nameIn" maxlength="8" placeholder="이름 (예: 서윤)" autocomplete="off"><button id="nameGo">시작하기</button><small>※ 모든 문자·사이트·번호는 체험용 가짜예요.</small></div></div>
+<div id="caption"></div>
+<div id="stage">
+  <div id="device">
+    <div id="screen">
+      <div id="wall"></div>
+      <div id="home" class="layer"></div>
+      <div id="lock" class="layer"></div>
+      <div id="pass" class="layer"></div>
+      <div id="app" class="layer"></div>
+      <div id="call" class="layer"></div>
+      <div id="banner"></div>
+      <div id="cam" class="layer"></div>
+      <div id="cc"><div class="cc-grid"><div class="cc-t"><svg width="26" height="30" viewBox="0 0 20 22" fill="currentColor"><path d="M5 1h10l-1.5 5h-7zM6.5 7h7v13a2 2 0 01-2 2h-3a2 2 0 01-2-2z"/></svg></div><div class="cc-t sm">✈</div><div class="cc-t sm">📶</div><div class="cc-t sm">🔒</div></div></div>
+      <div id="zblock" class="layer"></div>
+      <div id="camdot"></div>
+      <div id="modal" class="layer"></div>
+      <div id="sbar"><div id="sbTime"></div><div id="sbIcons"></div></div>
+      <div id="hbar" title="홈으로"></div>
+      <div id="boot" class="layer"><div class="ring"></div><div class="nm"></div></div>
+      <div id="off" class="layer on"><div class="msg">눌러서 전원 켜기</div></div>
+      <div id="notch"></div>
+      <div class="toast" id="toast"></div>
+    </div>
+  </div>
+</div>
+<div id="report"></div>
+<div id="below">
+  <div id="guide"></div>
+  <button id="offBtn">화면 끄기</button>
+</div>
+</div><!-- /root -->
+
+<script src="images.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
